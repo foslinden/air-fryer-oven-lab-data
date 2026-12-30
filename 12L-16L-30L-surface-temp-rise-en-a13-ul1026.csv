@@ -1,0 +1,52 @@
+Platform,Voltage_V,Freq_Hz,Power_W,Ambient_C,Mode_60min,Probe_Location,Peak_C,DeltaT_K,Compliance_Note
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Handle_Underside,32.0,7.0,Pass EN A13 35K metal / 60K plastic
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Control_Knobs_Max,46.0,21.0,Pass 60K polymer knob limit
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Top_Housing_Center,51.0,26.0,Pass EN A13 45K bare metal
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Side_Housing_Center_Max,54.0,29.0,Pass EN A13 45K bare metal
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Outer_Door_Glass_Center,54.0,29.0,Pass EN A13 60K glass limit
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Housing_10mm_From_Door_Seam,82.0,57.0,Door-gasket exhaust hot zone
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Test_Corner_Rear_Wall,91.0,66.0,IEC 65K wood wall check: increase rear standoff
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Test_Corner_Floor,53.0,28.0,Pass 65K floor limit
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Convection_Motor_Winding,115.0,90.0,Requires Class F (155C) or Class H (180C) insulation
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Power_Cord_Bifurcation,81.0,56.0,Exceeds 75C PVC 50K limit: requires 105C rubber/silicone cord
+12L_Double_Glass,220,50,1400,25.0,AirFry_230C,Cavity_Lamp_Holder,149.0,124.0,Requires 300C ceramic holder
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Handle_Underside,44.9,19.9,Pass grip limit
+30L_Mechanical_UL,120,60,1700,25.0,Toast_450F,Handle_Underside,45.2,20.2,Pass grip limit
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Control_Knobs_Max,66.0,41.0,Pass 60K polymer knob limit
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Top_10mm_From_Door_Seam,57.8,32.8,Pass bare metal threshold
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Left_Side_Exhaust_Louver,78.8,53.8,Requires hot-surface marking
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Outer_Door_Glass_Center,108.1,83.1,UL 1026 glass profile
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Convection_Motor_Winding,110.0,85.0,Hotter in High-Speed Air Fry vs 96.7C Toast
+30L_Mechanical_UL,120,60,1700,25.0,Toast_450F,Convection_Motor_Winding,96.7,71.7,Cooler in Static Toast
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Test_Corner_Rear_Wall,71.2,46.2,Pass 65K
+30L_Mechanical_UL,120,60,1700,25.0,Toast_450F,Test_Corner_Rear_Wall,77.4,52.4,Hotter in Static Toast
+30L_Mechanical_UL,120,60,1700,25.0,Toast_450F,Test_Corner_Floor,71.0,46.0,Hotter vs 67.6C in Air Fry
+30L_Mechanical_UL,120,60,1700,25.0,Toast_450F,Power_Cord_Bifurcation,69.5,44.5,Hotter vs 63.5C in Air Fry
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Internal_Heater_Lead_Wire,131.3,106.3,Requires 180C-200C fiberglass-braided silicone wire
+30L_Mechanical_UL,120,60,1700,25.0,AirFry_450F,Cavity_Lamp_Holder,134.8,109.8,Requires ceramic holder
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Handle_Inner_Side,56.3,31.3,Outer handle 39.0C (14.0K)
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Top_Housing_Center,49.9,24.9,Pass EN A13 45K
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Side_Housing_Center_Max,53.6,28.6,Pass EN A13 45K
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Outer_Door_Glass_Center,144.7,119.7,Fails EN A13 60K: upgrade to double-glass door required
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Control_PCB_IC_Max,70.2,45.2,Range 67.0-70.2C; safe below 105C capacitor/MCU ratings
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Power_Relay,56.1,31.1,Safe below 85C/105C relay rating
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Power_Cord_Bifurcation,48.7,23.7,Pass
+30L_Early_SinglePane_Proto,230,50,1700,25.0,AirFry_230C,Convection_Motor_Winding,112.0,87.0,Requires Class F/H insulation
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Start_Button,86.6,63.6,Exceeds 60K touch-button limit
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Function_Button,83.0,60.0,Borderline 60K
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Minus_Button,82.8,59.8,Borderline 60K
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Plus_Button,80.8,57.8,Near limit
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Time_Temp_Button,80.9,57.9,Near limit
+16L_Digital_Stage1_Sealed,127,60,1400,23.0,AirFry_450F,Top_Housing_Center,52.8,29.8,Pass
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Start_Button,84.8,61.8,Only -1.8K improvement; still exceeds 60K
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Function_Button,80.4,57.4,-2.6K
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Minus_Button,75.1,52.1,-7.7K
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Plus_Button,80.5,57.5,-0.3K
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Time_Temp_Button,79.8,56.8,-1.1K
+16L_Digital_Stage2_12x6mm_Vents,127,60,1400,23.0,AirFry_450F,Top_Housing_Center,48.1,25.1,-4.7K
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Start_Button,70.0,42.0,-21.6K vs Stage 1 even at hotter 28C ambient
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Function_Button,71.0,43.0,-17.0K vs Stage 1
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Minus_Button,73.0,45.0,-14.8K vs Stage 1
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Plus_Button,73.0,45.0,-12.8K vs Stage 1
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Time_Temp_Button,74.0,46.0,-11.9K vs Stage 1
+16L_Digital_Stage3_Vents_DCFan,127,60,1400,28.0,AirFry_450F,Top_Housing_Center,51.0,23.0,-6.8K vs Stage 1

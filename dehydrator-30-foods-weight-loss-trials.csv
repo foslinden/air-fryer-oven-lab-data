@@ -1,0 +1,31 @@
+Trial_Series,Food_Item,Cut_Spec_Prep,Layer_Tested,Temp_C,Temp_F,Duration_h,Raw_Weight_g,Dry_Weight_g,Weight_Loss_Pct,End_Texture_Observation,Hardware_Note
+60C-20Food-Trial,Beef Jerky (Marinated),"5 mm slices, overnight marinade","Layers 2, 4, 7",60,140,6.0,,,,"Fully dry, pliable leathery texture, clean fat rendering",SUS304 wire grids + stainless grease drip tray recommended
+60C-20Food-Trial,Whole Fresh Mushrooms,Whole cleaned caps (unsliced),Layer 2,60,140,11.0,,,,"Fully dry throughout, uniform shrinkage, zero case hardening",Remove alternate tray for taller whole caps
+60C-20Food-Trial,Leafy Herbs / Chives,20 mm cut green stems & leaves,Layer 3,60,140,10.0,,,,"Crisp dry leaves, pliable stems; dry leaves blew off wide mesh",Mandatory fine-mesh stainless screen or FDA silicone mat
+60C-20Food-Trial,Apple Slices (6 mm),6 mm peeled & cored slices,Layer 5,60,140,8.0,,,,"Fully dry, pliable flesh (minor residual moisture at 6h)",Baseline 60C produce cycle
+60C-20Food-Trial,Peach Slices,6 mm peeled & pitted slices,Layer 4,60,140,8.0,,,,"Fully dry, pliable flesh, uniform color",Even mid-tier horizontal airflow
+60C-20Food-Trial,Banana Slices (6 mm),6 mm ripe peeled slices,Layer 3,60,140,8.0,,,,Dry and pliable (remained chewy rather than crisp even at 24h),Use 74-77C for crisp banana chips
+60C-20Food-Trial,Tomato Slices,6 mm fresh slices,Layer 1,60,140,9.0,,,,Fully dry and pliable (minor moisture at 8h),Top tier matched full drying at 9h
+60C-20Food-Trial,Cucumber Slices,10 mm fresh slices,Layer 2,60,140,10.0,,,,"Fully dry, leathery finish",Even drying across thick watery slices
+60C-20Food-Trial,Eggplant Slices (10 mm),10 mm fresh slices,Layer 4,60,140,10.0,,,,Crisp fully dry finish (already crisp at 8h),Fast moisture release on wire mesh
+60C-20Food-Trial,Chili Pepper Rings,6 mm seeded rings,Layer 7,60,140,10.0,,,,Fully dry and crisp,Low-odor horizontal exhaust
+60C-20Food-Trial,Broccoli Florets,"Small florets, blanched 4 min",Layer 5,60,140,6.0,,,,"Fully dry, crisp florets with pliable stems",High-throughput blanched vegetable SKU
+60C-20Food-Trial,Carrot Slices,"6 mm slices, blanched 4 min","Layers 1, 3, 8",60,140,6.0,,,,"Fully dry leathery finish across top, middle, and bottom tiers",Confirms vertical uniformity across Layers 1/3/8
+60C-20Food-Trial,Potato Slices (Blanched),"6 mm slices, boiled 8 min","Layers 1, 4, 7, 8",60,140,8.0,,,,Layer 4 crisp; thicker slices on Layers 1/7/8 remained slightly soft,Maintain strict uniform slice thickness <= 4 mm
+60C-20Food-Trial,Cabbage Strips,30 mm cored strips,Layer 6,60,140,18.0,,,,"Crisp leaves, pliable leathery thick ribs",High-volume leafy vegetable benchmark
+60C-20Food-Trial,Celery Stalks,60 mm cut stalks,Layer 5,60,140,20.0,,,,Mostly dry leathery; minor moisture near front door,Rotate or slice thinner (< 10 mm) for dense fibrous stalks
+60C-20Food-Trial,Onion Slices,6 mm fresh slices,Layer 8,60,140,20.0,,,,Rear section fully dry leathery; slight moisture near door,Separate rings evenly for uniform front-to-rear drying
+60C-20Food-Trial,Orange / Lemon / Mango (Thick),6-10 mm slices,"Layers 6, 7, 8",60,140,21.0,,,,Fully dry flesh with crisp citrus peel (orange 24h; lemon & 10 mm mango 21h),Thick high-sugar fruit requires 74C for commercial speed
+60C-20Food-Trial,Whole Grapes (Unblanched),Whole washed intact skins,Layer 2,60,140,48.0,,,,Shrunk but retained internal moisture due to waxy unbroken skin,Blanch/check grape skins before drying raisins
+74C-Scale-Trial,Strawberry Slices,3 mm destemmed slices,Layer 2,74,165,6.0,100,12,88.0,Fully dry and pliable at 6h,6h cycle for chewy fruit snacks
+74C-Scale-Trial,Strawberry Slices (Crisp),3 mm destemmed slices,Layer 2,74,165,10.0,100,12,88.0,Fully dry and crisp chip texture at 10h,10h cycle for crisp retail fruit chips
+74C-Scale-Trial,Cantaloupe Slices (Layer 5),"6 mm slices, hot-water blanched 2 min",Layer 5,74,165,10.0,,,91.0,Dry and crisp (reached 89% at 6h),Matched Layer 7 identically at 91.0%
+74C-Scale-Trial,Cantaloupe Slices (Layer 7),"6 mm slices, hot-water blanched 2 min",Layer 7,74,165,10.0,,,91.0,Dry and crisp (already 91% at 6h),Zero top-to-bottom drying lag
+74C-Scale-Trial,Pineapple Rings (Layer 4),"6 mm slices, 15 min saline soak",Layer 4,74,165,10.0,,,86.0,Pliable dry flesh (82% at 6h -> 86% at 10h),Matched Layer 8 identically at 86.0%
+74C-Scale-Trial,Pineapple Rings (Layer 8),"6 mm slices, 15 min saline soak",Layer 8,74,165,10.0,,,86.0,Pliable dry flesh (82% at 6h -> 86% at 10h),Confirms zero tray rotation needed
+74C-Scale-Trial,Grapefruit Slices,6 mm peeled & seeded slices,Layer 1,74,165,10.0,,,83.0,Dry and crisp (69% at 6h -> 83% at 10h),High-moisture citrus needs full 10h cycle
+74C-Scale-Trial,Mango Slices (6 mm),6 mm peeled slices,Layer 3,74,165,10.0,203,35,82.8,Pliable dry mango leather (78% at 6h -> 82.8% at 10h),Scale-verified 203 g -> 35 g
+74C-Scale-Trial,Dragon Fruit Slices,6 mm peeled slices,Layer 6,74,165,10.0,,,82.0,Pliable finish (72% at 6h -> 82% at 10h),Dense gelatinous pulp benefits from 10h cycle
+77C-Scale-Trial,Apple Slices (3 mm),3 mm (1/8 in) peeled & cored slices,Layer 6,77,170,5.0,,,88.0,Dry and pliable in 5h (crisp by 11h),Fast 5h commercial turnover supporting 2-3 batches/day
+77C-Scale-Trial,Sweet Potato Pet Chews,"3 mm (1/8 in) slices, 20 min cold soak",Layer 3,77,170,11.0,128,28,78.1,"Crisp dry at 5h (33 g, 74.2%); shelf-stable 28 g (78.1%) at 11h",Core single-ingredient dog chew OEM benchmark
+77C-Scale-Trial,Marinated Tofu Jerky,6 mm (1/4 in) marinated slices,Layer 1,77,170,11.0,153,41,73.2,"Dry and pliable at 11h, clean release from uncoated SUS304",Saline marinade validates SUS304 corrosion resistance

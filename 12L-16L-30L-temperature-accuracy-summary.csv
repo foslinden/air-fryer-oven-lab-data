@@ -1,0 +1,6 @@
+platform_cavity,mode,setpoint,time_to_180C_min,first_peak_C,steady_avg_C,cycling_band_pm_C,sampling_sec
+12L,Air Fry (Forced Convection),230C,2.5,220.1,197.0,17.1,5
+16L,Air Fry (Forced Convection),230C,2.8,219.4,195.8,8.0,5
+30L,Air Fry (Forced Convection),230C,4.6,221.6,202.2,15.0,5
+30L,Tight-Band Steady Run,450F (232C),4.8,224.8,211.4,13.3,5
+12L,Radiant Toast (Static Heat),230C,2.2,259.6,213.8,24.4,5
