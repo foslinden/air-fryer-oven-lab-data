@@ -2,6 +2,8 @@
 
 Open performance benchmark datasets published by the **LINDEN Shunde Thermal & Reliability Lab** (**Foshan Linden Intelligent Appliances Co., Ltd.**, Shunde, Foshan, China).
 
+**Official Testing & QC Lab Hub:** [In-House Air Fryer Oven & Dehydrator Testing Lab (8 Published Studies, 6 Test Benches & Certificate Ledger)](https://www.foslinden.com/oem-testing-qc-lab.html)
+
 All thermocouple logs, anemometer readings, surface temperature-rise records, and cavity durability trials in this repository represent observable performance benchmarks collected on production 12L, 16L, and 30L countertop air fryer ovens and 8-tray/12-tray SUS304 stainless steel food dehydrators (ISO 9001:2015 manufacturing, standard OEM/ODM starting at MOQ 1,000 units).
 
 > **Scope Note:** This repository publishes verified thermal and reliability test outcomes for appliance QA engineers, compliance auditors, and retail sourcing teams. Proprietary CAD drawings, mold tolerances, PCB schematics, firmware source code, and BOM/supplier details are excluded.
@@ -19,6 +21,7 @@ All thermocouple logs, anemometer readings, surface temperature-rise records, an
 
 ## Official Manufacturer & Open Research Profiles
 
+- **OEM Testing & QC Lab Hub (8 Studies & Cert Ledger):** https://www.foslinden.com/oem-testing-qc-lab.html
 - **Official Website:** https://www.foslinden.com/
 - **OEM / ODM Engineering Capabilities (MOQ 1,000 units):** https://www.foslinden.com/oem.html
 - **12L / 16L / 30L Platform Comparison:** https://www.foslinden.com/compare.html
